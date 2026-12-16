@@ -5,7 +5,7 @@
 您的认可将帮助我优化功能、修复问题，并为您带来更好的使用体验！感谢您的慷慨支持！
 
 <p align="center">
-  <img src="alipay.jpg" width="300" alt="支付宝">
+  <img src="https://raw.githubusercontent.com/Daoqingjun/SheepSkip/main/docs/images/sponsor-alipay.jpg" width="300" alt="支付宝">
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="wechat.png" width="300" alt="微信">
+  <img src="https://raw.githubusercontent.com/Daoqingjun/SheepSkip/main/docs/images/sponsor-wechat.png" width="300" alt="微信">
 </p>
